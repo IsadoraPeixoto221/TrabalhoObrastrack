@@ -1,0 +1,37 @@
+<svg width="360" height="200" viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LSI Solutions">
+    <defs>
+        <linearGradient id="badge" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#93c0ff"/>
+            <stop offset="100%" stop-color="#1f6bff"/>
+        </linearGradient>
+    </defs>
+    <rect x="10" y="10" width="340" height="180" rx="28" fill="#0a1b3f"/>
+    <rect x="18" y="18" width="324" height="164" rx="24" fill="url(#badge)"/>
+
+    <!-- skyline -->
+    <g fill="#0a1b3f" opacity="0.7">
+        <rect x="55" y="95" width="30" height="60" rx="4"/>
+        <rect x="92" y="75" width="38" height="80" rx="4"/>
+        <rect x="138" y="62" width="36" height="93" rx="4"/>
+        <rect x="182" y="50" width="42" height="105" rx="4"/>
+        <rect x="232" y="70" width="34" height="85" rx="4"/>
+        <rect x="273" y="88" width="30" height="67" rx="4"/>
+    </g>
+
+    <!-- trio -->
+    <g>
+        <circle cx="140" cy="108" r="28" fill="#0a1b3f"/>
+        <circle cx="180" cy="98" r="32" fill="#0a1b3f"/>
+        <circle cx="220" cy="108" r="28" fill="#0a1b3f"/>
+
+        <path d="M115 155c10-32 50-32 60 0v35h-60z" fill="#0a1b3f"/>
+        <path d="M155 165c12-38 56-38 68 0v25h-68z" fill="#0a1b3f"/>
+        <path d="M195 155c10-32 50-32 60 0v35h-60z" fill="#0a1b3f"/>
+
+        <path d="M118 110c0-18 44-18 44 0v16h-44z" fill="#ffd45f"/>
+        <path d="M158 100c0-20 44-20 44 0v20h-44z" fill="#ffd45f"/>
+        <path d="M198 110c0-18 44-18 44 0v16h-44z" fill="#ffd45f"/>
+    </g>
+
+</svg>
+

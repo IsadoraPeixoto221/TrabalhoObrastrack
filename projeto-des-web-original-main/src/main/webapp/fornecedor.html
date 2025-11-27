@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Fornecedores | ObrasTrack</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body data-page="fornecedor">
+<header class="topbar">
+    <a href="index.html" class="topbar__brand">ObrasTrack</a>
+    <nav class="topbar__nav">
+        <a href="fornecedor.html" class="active">Fornecedores</a>
+    </nav>
+</header>
+
+<main class="page">
+    <section class="page__hero">
+        <div>
+            <p class="hero__eyebrow">Rede de suprimentos</p>
+            <h1>Fornecedores</h1>
+            <p>Gerencie parceiros estratégicos e mantenha os dados sempre atualizados.</p>
+        </div>
+    </section>
+
+    <section class="page__card">
+        <div class="page__card-header">
+            <h2>Formulário</h2>
+            <p data-feedback></p>
+        </div>
+        <form data-form class="form-grid">
+            <label>
+                ID (para buscas/edições)
+                <input type="number" name="id" placeholder="Ex.: 21">
+            </label>
+            <label>
+                Nome fornecedor
+                <input type="text" name="nome" placeholder="Construsul Materiais" required>
+            </label>
+            <label>
+                CNPJ
+                <input type="text" name="cnpj" placeholder="Somente números" required maxlength="14">
+            </label>
+            <label>
+                E-mail
+                <input type="email" name="email" placeholder="contato@empresa.com">
+            </label>
+            <label>
+                Telefone
+                <input type="text" name="telefone" placeholder="(11) 90000-0000" required>
+            </label>
+            <label>
+                Especialidade
+                <input type="text" name="especialidade" placeholder="Acabamentos, elétrica...">
+            </label>
+            <div class="form__actions form-grid--full">
+                <button type="button" class="btn" data-action="create">Cadastrar</button>
+                <button type="button" class="btn btn--outline" data-action="update">Atualizar</button>
+                <button type="button" class="btn btn--danger" data-action="delete">Excluir</button>
+                <button type="button" class="btn btn--ghost" data-action="search">Buscar por ID</button>
+                <button type="button" class="btn btn--ghost" data-action="clear">Limpar</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="page__card">
+        <div class="page__card-header">
+            <h2>Lista de Fornecedores</h2>
+            <span data-total></span>
+        </div>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nome</th>
+                    <th>CNPJ</th>
+                    <th>E-mail</th>
+                    <th>Telefone</th>
+                    <th>Especialidade</th>
+                    <th>Ações</th>
+                </tr>
+                </thead>
+                <tbody data-table-body></tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<footer class="footer footer--compact">
+    <p>LSI Solutions · (11) 4000-1234 · contato@lsisolutions.com</p>
+</footer>
+</body>
+</html>
+
